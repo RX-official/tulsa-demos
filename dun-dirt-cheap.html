@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dun' Dirt Cheap Lawn & Landscape | Tulsa, OK</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --green: #2d6a35;
+      --lime: #6abf44;
+      --earth: #4a3728;
+      --light: #f4f7f2;
+      --mid: #6d8268;
+    }
+    body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--light); color: var(--earth); }
+
+    /* HERO */
+    .hero {
+      position: relative;
+      color: #fff;
+      padding: 90px 24px 70px;
+      text-align: center;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('https://static.wixstatic.com/media/d9460b_85afca05157f43f6aa84c6336698ca00~mv2.jpg');
+      background-size: cover;
+      background-position: center;
+      filter: brightness(0.30);
+      z-index: 0;
+    }
+    .hero > * { position: relative; z-index: 1; }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.4rem); font-weight: 900; line-height: 1.1; }
+    .hero h1 .highlight { color: var(--lime); }
+    .hero .sub { margin-top: 14px; font-size: 1.15rem; color: #c8e8c0; max-width: 500px; margin-inline: auto; }
+    .price-tag {
+      display: inline-block;
+      background: var(--lime);
+      color: var(--earth);
+      font-weight: 800;
+      font-size: .9rem;
+      padding: 8px 22px;
+      border-radius: 30px;
+      margin-top: 28px;
+    }
+
+    /* SERVICES */
+    .services {
+      max-width: 920px;
+      margin: 64px auto;
+      padding: 0 24px;
+    }
+    .services h2 { text-align: center; font-size: 1.7rem; font-weight: 800; margin-bottom: 40px; color: var(--green); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 28px 24px;
+      box-shadow: 0 2px 14px rgba(0,0,0,.07);
+      border-left: 4px solid var(--lime);
+    }
+    .card .icon { font-size: 1.8rem; margin-bottom: 12px; }
+    .card h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 8px; }
+    .card p { font-size: .9rem; color: var(--mid); line-height: 1.6; }
+
+    /* PROMISE */
+    .promise {
+      background: #fff;
+      padding: 64px 24px;
+      text-align: center;
+    }
+    .promise h2 { font-size: 1.7rem; font-weight: 800; margin-bottom: 16px; color: var(--green); }
+    .promise p { max-width: 600px; margin: 0 auto; color: #666; line-height: 1.8; font-size: 1rem; }
+    .promise .tagline {
+      margin-top: 28px;
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--green);
+    }
+
+    /* SERVICE AREA */
+    .area {
+      background: var(--earth);
+      color: #fff;
+      padding: 48px 24px;
+      text-align: center;
+    }
+    .area h2 { font-size: 1.4rem; font-weight: 700; margin-bottom: 18px; }
+    .cities { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+    .city { background: rgba(255,255,255,.12); padding: 6px 16px; border-radius: 20px; font-size: .9rem; }
+
+    /* CONTACT */
+    .contact {
+      background: var(--green);
+      color: #fff;
+      padding: 60px 24px;
+      text-align: center;
+    }
+    .contact h2 { font-size: 1.7rem; font-weight: 800; margin-bottom: 20px; }
+    .contact p { font-size: 1.05rem; opacity: .9; margin: 6px 0; }
+
+    footer { background: var(--earth); color: #8a7060; text-align: center; padding: 20px; font-size: .8rem; }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <h1>Dun' <span class="highlight">Dirt Cheap</span><br>Lawn & Landscape</h1>
+    <p class="sub">Professional lawn care and landscaping for Tulsa homeowners and businesses — quality work at a price that makes sense.</p>
+    <div class="price-tag">💰 Free Estimates · No Contracts</div>
+  </section>
+
+  <section class="services">
+    <h2>What We Take Care Of</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">🌱</div>
+        <h3>Lawn Mowing & Edging</h3>
+        <p>Regular mowing, crisp edging, and blowing keep your lawn looking sharp week after week.</p>
+      </div>
+      <div class="card">
+        <div class="icon">✂️</div>
+        <h3>Trimming & Pruning</h3>
+        <p>Shrub shaping, tree trimming, and hedge work to keep your landscaping neat and healthy.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🍂</div>
+        <h3>Cleanup & Leaf Removal</h3>
+        <p>Seasonal cleanups, leaf removal, and yard debris haul-off to keep things tidy year-round.</p>
+      </div>
+      <div class="card">
+        <div class="icon">🌻</div>
+        <h3>Landscaping & Mulching</h3>
+        <p>Mulch installation, bed edging, and basic landscaping to boost your property's curb appeal.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="promise">
+    <h2>Honest Work. Fair Prices.</h2>
+    <p>Dun' Dirt Cheap Lawn & Landscape was built on the idea that homeowners deserve reliable, professional service without the premium price tag. We show up on time, do the job right, and treat your property with respect.</p>
+    <div class="tagline">No shortcuts. No excuses. Just a clean yard.</div>
+  </section>
+
+  <section class="area">
+    <h2>Serving the Greater Tulsa Area</h2>
+    <div class="cities">
+      <div class="city">Tulsa</div>
+      <div class="city">Broken Arrow</div>
+      <div class="city">Owasso</div>
+      <div class="city">Jenks</div>
+      <div class="city">Bixby</div>
+      <div class="city">Sand Springs</div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Get Your Free Estimate</h2>
+    <p>📍 6722 S 111th E Ave, Tulsa, Oklahoma</p>
+    <p>📞 918-416-1486</p>
+    <p>✉️ dundirtcheaptulsa@gmail.com</p>
+    <p style="margin-top:16px; font-size:.9rem; opacity:.75;">Email us your address and what you need — we'll get back to you fast.</p>
+  </section>
+
+  <footer>© 2025 Dun' Dirt Cheap Lawn & Landscape · Tulsa, Oklahoma</footer>
+
+</body>
+</html>
